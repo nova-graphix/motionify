@@ -1,0 +1,58 @@
+{
+  "name": "motionify",
+  "version": "1.0.0",
+  "description": "A tiny animation library for tweening any object, with React components and CSS animation presets",
+  "type": "module",
+  "files": [
+    "dist/*.js",
+    "dist/motionify.svg",
+    "LICENSE"
+  ],
+  "main": "./dist/motionify.js",
+  "module": "./dist/motionify.js",
+  "exports": {
+    ".": "./dist/motionify.js",
+    "./react": "./dist/motionify-react.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nova-graphix/motionify.git"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "presets:dump": "node scripts/dump-presets.mjs"
+  },
+  "keywords": [
+    "animation",
+    "tween",
+    "tweening",
+    "easing",
+    "motion",
+    "react",
+    "css",
+    "css-animations",
+    "animate.css",
+    "keyframes"
+  ],
+  "author": "nova-graphix",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/nova-graphix/motionify/issues"
+  },
+  "homepage": "https://github.com/nova-graphix/motionify",
+  "devDependencies": {
+    "react": "^19.2.7",
+    "vite": "^8.1.3"
+  },
+  "peerDependencies": {
+    "react": ">=19.1"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

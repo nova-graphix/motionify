@@ -1,0 +1,28 @@
+<svg height="800px"
+	width="800px"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	viewBox="52 34 360 360"
+	xml:space="preserve">
+	<!-- 같은 사각형의 회전 전 / 회전 후.
+	     오른쪽 아래 모서리(260,370)를 축으로 45° 돌린 모습이다.
+	     viewBox는 그림에 딱 맞췄다 — 파비콘 크기에서 여백 때문에 작아 보이지 않도록. -->
+	<g stroke="#191919" stroke-width="24" stroke-linejoin="round">
+
+		<!-- 회전 후 -->
+		<rect x="70" y="180" width="190" height="190" rx="18"
+			fill="#e4e4e4"
+			transform="rotate(45 260 370)"/>
+
+		<!-- 회전 전 -->
+		<rect x="70" y="180" width="190" height="190" rx="18"
+			fill="none"/>
+
+	</g>
+
+	<!-- 회전 방향 -->
+	<g fill="none" stroke="#191919" stroke-width="21" stroke-linecap="round">
+		<path d="M66,146 Q104,78 162,78"/>
+	</g>
+	<polygon points="162,112 162,44 218,78" fill="#191919"/>
+</svg>
